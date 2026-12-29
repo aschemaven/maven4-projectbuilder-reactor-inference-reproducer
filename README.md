@@ -1,6 +1,6 @@
 # Reproducer: Maven 3 `ProjectBuilder` loses reactor-inferred versions (model 4.1.0)
 
-Reproducer for apache/maven#ISSUE.
+Reproducer for [apache/maven#14444](https://github.com/apache/maven/issues/14444).
 
 Model 4.1.0 lets a reactor leave out versions that Maven infers from the reactor, for example the version of a sibling in the root `<dependencyManagement>`.
 The reactor build accepts this.
